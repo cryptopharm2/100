@@ -1,0 +1,6 @@
+{
+  "name": "ONE-100 CUT AND BEAUTY SALON",
+  "description": "Luxury beauty, haircare, skincare, and precision grooming salon in Ibeju Lekki, Lagos, Nigeria.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
